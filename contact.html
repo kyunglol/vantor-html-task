@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vantor Interactive | Contact</title>
+  <meta name="description" content="Contact Vantor about products, repairs or the developer program.">
+  <link rel="icon" href="assets/icons/favicon.svg">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="logo" href="index.html">Vantor</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+<h1>Contact us</h1><p>All fields are required unless marked optional. This demo does not send your message anywhere.</p>
+<form action="contact.html" method="get">
+<fieldset><legend>Your details</legend>
+<label for="name">Full name</label><input id="name" name="name" autocomplete="name" required minlength="2">
+<label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></fieldset>
+<fieldset><legend>Your request</legend>
+<label for="topic">Topic</label><select id="topic" name="topic" required><option value="">Choose a topic</option><option value="product">Product question</option><option value="repair">Repair</option><option value="developer">Developer program</option></select>
+<label for="message">Message (at least 20 characters)</label><textarea id="message" name="message" rows="6" minlength="20" required></textarea>
+<label><input type="checkbox" name="consent" required> I agree to the <a href="privacy.html">Privacy Policy</a></label></fieldset>
+<button type="submit">Send message</button></form>
+  </main>
+  <footer>
+    <p>&copy; 2026 Vantor Interactive, a fictional company.</p>
+    <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms &amp; Conditions</a></nav>
+    <address><a href="mailto:hello@vantor.example">hello@vantor.example</a></address>
+  </footer>
+</body>
+</html>
